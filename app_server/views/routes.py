@@ -20,9 +20,6 @@ def process_article(topic: str):
 
     article = news_result["article"]
 
-    # Optional: check if the article matches the requested topic
-    # Currently ignoring the topic parameter, but filtering can be added
-
     # Step 2: Classify the article using HuggingFace
     classified_result = classify_article(article)
     if classified_result.get("status") != "success":

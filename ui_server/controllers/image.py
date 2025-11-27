@@ -65,8 +65,9 @@ def get_guardian_image_for_entity(entity):
     }
 
     try:
+        # Send a GET request to the API with a 15-second timeout and parse the JSON response immediately
         response = requests.get(url, params=params, timeout=15).json()
-        results = response.get("response", {}).get("results", [])
+        results = response.get("response", {}).get("results", []) # Extract the 'results' list from the nested JSON structure.
         if results:
             fields = results[0].get("fields", {})
             return fields.get("thumbnail") or fields.get("main") or None

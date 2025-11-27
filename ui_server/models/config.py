@@ -1,7 +1,7 @@
 # config.py
 
 # Kafka settings
-KAFKA_BROKER = "localhost:9092"  # Make sure this matches your container's port
+KAFKA_BROKER = "localhost:9092"  # Make sure this matches the container's port
 TOPICS = {
     "בידור": "entertainment",  # Hebrew key mapped to English topic
     "פוליטיקה": "politics",

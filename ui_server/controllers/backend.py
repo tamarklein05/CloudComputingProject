@@ -41,7 +41,7 @@ def fetch_articles_by_ids(ids):
     if not ids:
         return []
     try:
-        # Establish a connection to the SQL Server database
+        # Establish a secured connection to the SQL Server database
         with pyodbc.connect(conn_str, timeout=5) as conn:
             cursor = conn.cursor()
             # Prepare placeholders for the SQL query based on number of IDs

@@ -145,5 +145,4 @@ with gr.Blocks(title="NewNews") as demo:
 
 if __name__ == "__main__":
     base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    icon_path = os.path.join(base_dir, "icons", "icon.png")
     demo.launch()

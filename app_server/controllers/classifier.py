@@ -30,7 +30,6 @@ def classify_article(article: dict):
         return {"status": "error", "message": "No content to classify."}
 
     try:
-        # סיווג באמצעות המודל המקומי
         result = classifier(
             text_to_classify,
             candidate_labels=CANDIDATE_LABELS,
@@ -46,7 +45,6 @@ def classify_article(article: dict):
             "comments": comments
         }
 
-        # שמירה לאפשרות בדיקה
         with open("article_classified_full.json", "w", encoding="utf-8") as f:
             json.dump(minimal_json, f, ensure_ascii=False, indent=2)
 
