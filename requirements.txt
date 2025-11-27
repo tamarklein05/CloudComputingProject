@@ -13,7 +13,7 @@ torch==2.2.0
 pyodbc==4.0.39
 
 # Gradio for web interface
-gradio==3.43.1
+gradio==4.44.1
 kafka-python==2.2.0
 
 
