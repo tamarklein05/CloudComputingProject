@@ -206,3 +206,7 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/models/ 
 models/ 
+
+article_classified_full.json
+articles_guardian.json
+keys.json
